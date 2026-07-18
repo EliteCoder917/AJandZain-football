@@ -54,10 +54,10 @@
    Notion database (see /netlify/functions/booking.js and README.md).
 
    Set BOOKING_ENDPOINT below to wherever you deploy the function:
+     • Vercel            : "/api/booking"            (current)
      • Netlify Functions : "/.netlify/functions/booking"
-     • Vercel            : "/api/booking"
    ========================================================================== */
-const BOOKING_ENDPOINT = "/.netlify/functions/booking";
+const BOOKING_ENDPOINT = "/api/booking";
 
 (function () {
   const form = document.getElementById("booking-form");
