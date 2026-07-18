@@ -1,0 +1,26 @@
+# Netlify deployment config for AJ Football Coaching
+[build]
+  publish = "."
+  functions = "netlify/functions"
+
+# Nice URLs: /about instead of /about.html
+[[redirects]]
+  from = "/about"
+  to = "/about.html"
+  status = 200
+[[redirects]]
+  from = "/coaches"
+  to = "/coaches.html"
+  status = 200
+[[redirects]]
+  from = "/programmes"
+  to = "/programmes.html"
+  status = 200
+[[redirects]]
+  from = "/bookings"
+  to = "/bookings.html"
+  status = 200
+[[redirects]]
+  from = "/contact"
+  to = "/contact.html"
+  status = 200

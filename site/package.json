@@ -1,0 +1,13 @@
+{
+  "name": "aj-football-coaching",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Website for AJ Football Coaching, Chelmsford — static site with Notion bookings",
+  "scripts": {
+    "start": "node scripts/dev-server.js",
+    "dev": "netlify dev",
+    "deploy": "netlify deploy --prod"
+  },
+  "keywords": ["football", "coaching", "chelmsford", "essex"],
+  "license": "UNLICENSED"
+}
