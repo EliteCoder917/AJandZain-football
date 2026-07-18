@@ -59,27 +59,31 @@ In Notion, create a database (Table) called **Bookings** with these properties
 4. Copy the **database ID** from its URL:
    `notion.so/workspace/**DATABASE_ID**?v=...` (the 32-character block).
 
-### 3. Deploy (Netlify — recommended)
+### 3. Deploy (Vercel — current setup)
 
-1. Push this folder to GitHub and "Import" it on <https://app.netlify.com>, **or**
-   drag-and-drop the folder into Netlify.
-2. In **Site settings → Environment variables**, add:
+All site files live at the **repo root** (no subfolder), so Vercel's Root
+Directory should be left at its **default (`./`)** — do NOT set it to `site`.
+
+1. Push to GitHub and "Import" the repo on <https://vercel.com>, **or** run
+   `vercel` from this folder.
+2. In **Project → Settings → Environment Variables**, add:
    - `NOTION_TOKEN` = your integration secret
    - `NOTION_DATABASE_ID` = your database ID
-3. Deploy. The function lives at `/.netlify/functions/booking` — already wired up
-   in `js/main.js`.
+3. Redeploy. The booking function is live at `/api/booking` (`api/booking.js`),
+   already wired up in `js/main.js`.
 
 That's it — every booking now appears in your Notion database instantly.
 
-### Using Vercel instead
+### Using Netlify instead
 
-Move the function to `/api/booking.js` (see the template at the bottom of
-`netlify/functions/booking.js`), add the same two environment variables in the
-Vercel dashboard, and change one line in `js/main.js`:
+A Netlify function (`netlify/functions/booking.js`) and `netlify.toml` are also
+included. To use Netlify, change one line in `js/main.js`:
 
 ```js
-const BOOKING_ENDPOINT = "/api/booking";
+const BOOKING_ENDPOINT = "/.netlify/functions/booking";
 ```
+
+then add the same two environment variables in the Netlify dashboard.
 
 ---
 
