@@ -1,5 +1,5 @@
 /* ==========================================================================
-   AJ Football Coaching — shared behaviour
+   AZ Football Development — shared behaviour
    ========================================================================== */
 
 /* ------- Mobile nav toggle ------- */
@@ -103,7 +103,7 @@ const BOOKING_ENDPOINT = "/api/booking";
     } catch (err) {
       setStatus(
         "error",
-        "Sorry — we couldn't submit the form automatically. Please email us at hello@ajfootball.co.uk or call 07000 000000 and we'll get you booked in."
+        "Sorry — we couldn't submit the form automatically. Please email us at azfootballdevoplment@gmail.com or call 07983 883809 and we'll get you booked in."
       );
       console.error(err);
     } finally {
@@ -132,10 +132,10 @@ const BOOKING_ENDPOINT = "/api/booking";
       "\n\n" + (d.message || "")
     );
     window.location.href =
-      "mailto:hello@ajfootball.co.uk?subject=" + subject + "&body=" + body;
+      "mailto:azfootballdevoplment@gmail.com?subject=" + subject + "&body=" + body;
     if (status) {
       status.className = "form-status show success";
-      status.textContent = "Opening your email app… if nothing happens, email us directly at hello@ajfootball.co.uk";
+      status.textContent = "Opening your email app… if nothing happens, email us directly at azfootballdevoplment@gmail.com";
     }
   });
 })();
