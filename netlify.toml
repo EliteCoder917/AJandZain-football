@@ -1,7 +1,6 @@
-# Netlify deployment config for AJ Football Coaching
+# Netlify deployment config for AZ Football Development
 [build]
   publish = "."
-  functions = "netlify/functions"
 
 # Nice URLs: /about instead of /about.html
 [[redirects]]

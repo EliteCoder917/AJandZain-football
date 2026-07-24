@@ -359,6 +359,12 @@ section { position: relative; z-index: 1; }
   grid-template-columns: repeat(4, 1fr);
   gap: 20px;
 }
+.mentor-grid-3 {
+  grid-template-columns: repeat(3, minmax(0, 280px));
+  max-width: 940px;
+  margin: 0 auto;
+  justify-content: center;
+}
 .mentor {
   background: var(--bg-3);
   border: 1px solid var(--line-soft);
@@ -517,6 +523,39 @@ section { position: relative; z-index: 1; }
 .info-item h4 { font-size: 1rem; margin-bottom: 4px; }
 .info-item p, .info-item a { color: var(--muted); font-size: 0.92rem; }
 .info-item a:hover { color: var(--claret-3); }
+.info-panel-row { grid-template-columns: repeat(3, 1fr); margin-top: 40px; }
+
+/* ------------------------------------------------------- Contact CTA cards */
+.contact-cta-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 22px;
+  max-width: 820px;
+  margin: 0 auto;
+}
+.contact-cta {
+  background: var(--bg-3);
+  border: 1px solid var(--line-soft);
+  border-radius: var(--radius);
+  padding: 40px 30px;
+  text-align: center;
+  transition: transform 0.25s var(--ease), border-color 0.25s;
+}
+.contact-cta:hover { transform: translateY(-4px); border-color: var(--claret-2); }
+.contact-cta .ico {
+  width: 56px; height: 56px;
+  margin: 0 auto 20px;
+  border-radius: 14px;
+  display: grid; place-items: center;
+  background: linear-gradient(145deg, rgba(179,25,66,0.22), rgba(179,25,66,0.06));
+  border: 1px solid rgba(179,25,66,0.3);
+  color: var(--claret-3);
+}
+.contact-cta .ico svg { width: 26px; height: 26px; }
+.contact-cta h3 { font-size: 1.15rem; margin-bottom: 10px; }
+.contact-cta .big { font-size: 1.4rem; font-weight: 800; color: var(--text); letter-spacing: -0.01em; }
+.contact-cta .big.small-email { font-size: 1.05rem; word-break: break-word; }
+.contact-cta .hint { display: block; margin-top: 14px; font-size: 0.82rem; color: var(--faint); }
 
 /* ------------------------------------------------------------- About prose */
 .prose { max-width: 720px; }
@@ -621,6 +660,7 @@ section { position: relative; z-index: 1; }
   .hero-media { max-width: 440px; }
   .features, .prog-grid { grid-template-columns: 1fr 1fr; }
   .mentor-grid { grid-template-columns: 1fr 1fr; }
+  .info-panel-row { grid-template-columns: 1fr; }
   .split { grid-template-columns: 1fr; gap: 36px; }
   .footer-grid { grid-template-columns: 1fr 1fr; gap: 32px; }
 }
@@ -647,7 +687,7 @@ section { position: relative; z-index: 1; }
   .nav-toggle.open span:nth-child(2) { opacity: 0; }
   .nav-toggle.open span:nth-child(3) { transform: translateY(-6px) rotate(-45deg); }
 
-  .features, .prog-grid, .coach-grid, .mentor-grid, .form-shell, .values { grid-template-columns: 1fr; }
+  .features, .prog-grid, .coach-grid, .mentor-grid, .form-shell, .values, .contact-cta-grid, .info-panel-row { grid-template-columns: 1fr; }
   .field-row { grid-template-columns: 1fr; }
   .hero-stats { flex-wrap: wrap; gap: 22px; }
   .cta-band { padding: 40px 24px; }

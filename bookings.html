@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Book a Session · AZ Football Development, Chelmsford</title>
-  <meta name="description" content="Book your football coaching session in Chelmsford with AJ & Zain. Choose your programme, pick a date and we'll confirm within 24 hours." />
+  <meta name="description" content="Book your football coaching session in Chelmsford with AJ & Zain. Call or email us and we'll sort your session time and payment directly." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
@@ -32,106 +32,44 @@
     <div class="wrap reveal">
       <span class="eyebrow">Bookings</span>
       <h1>Book your session</h1>
-      <p>Fill in the form below and your request drops straight into our booking system. AJ or Zain will confirm your slot within 24 hours.</p>
+      <p>No online forms — just call or email us directly. We'll sort your programme, session time and payment together, in person or on the phone.</p>
     </div>
   </section>
 
   <section class="section" style="padding-top:20px;">
     <div class="wrap">
-      <div class="form-shell">
+      <div class="contact-cta-grid">
+        <a href="tel:07983883809" class="contact-cta reveal">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3-8.6A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.3 1.8.7 2.6a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.5-1.2a2 2 0 0 1 2.1-.5c.8.4 1.7.6 2.6.7a2 2 0 0 1 1.7 2z"/></svg></div>
+          <h3>Call us</h3>
+          <p class="big">07983 883809</p>
+          <span class="hint">Tap to call</span>
+        </a>
+        <a href="mailto:azfootballdevoplment@gmail.com" class="contact-cta reveal">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16v16H4z" fill="none"/><path d="M4 6l8 6 8-6"/></svg></div>
+          <h3>Email us</h3>
+          <p class="big small-email">azfootballdevoplment@gmail.com</p>
+          <span class="hint">Tap to email</span>
+        </a>
+      </div>
 
-        <!-- ====== BOOKING FORM ====== -->
-        <div class="form-card reveal">
-          <form id="booking-form" novalidate>
-            <div class="field">
-              <label for="name">Your name <span class="req">*</span></label>
-              <input type="text" id="name" name="name" placeholder="Parent or player name" required />
-            </div>
-
-            <div class="field-row">
-              <div class="field">
-                <label for="email">Email <span class="req">*</span></label>
-                <input type="email" id="email" name="email" placeholder="you@email.com" required />
-              </div>
-              <div class="field">
-                <label for="phone">Phone <span class="req">*</span></label>
-                <input type="tel" id="phone" name="phone" placeholder="07…" required />
-              </div>
-            </div>
-
-            <div class="field-row">
-              <div class="field">
-                <label for="player">Player name &amp; age</label>
-                <input type="text" id="player" name="player" placeholder="e.g. Jamie, 11" />
-              </div>
-              <div class="field">
-                <label for="coach">Preferred coach</label>
-                <select id="coach" name="coach">
-                  <option value="No preference">No preference</option>
-                  <option value="AJ">AJ</option>
-                  <option value="Zain">Zain</option>
-                </select>
-              </div>
-            </div>
-
-            <div class="field">
-              <label for="programme">Programme <span class="req">*</span></label>
-              <select id="programme" name="programme" required>
-                <option value="">Choose a programme…</option>
-                <option value="1-to-1 Coaching">1-to-1 Coaching — £35/hr</option>
-                <option value="Small Group">Small Group (2–4) — £15/player</option>
-              </select>
-            </div>
-
-            <div class="field-row">
-              <div class="field">
-                <label for="date">Preferred date <span class="req">*</span></label>
-                <input type="date" id="date" name="date" required />
-              </div>
-              <div class="field">
-                <label for="time">Preferred time</label>
-                <select id="time" name="time">
-                  <option value="">Any time</option>
-                  <option value="Morning">Morning</option>
-                  <option value="Afternoon">Afternoon</option>
-                  <option value="After school / evening">After school / evening</option>
-                  <option value="Weekend">Weekend</option>
-                </select>
-              </div>
-            </div>
-
-            <div class="field">
-              <label for="message">Anything we should know?</label>
-              <textarea id="message" name="message" placeholder="Player's level, goals, position, injuries, or anything else…"></textarea>
-            </div>
-
-            <button type="submit" class="btn btn-primary btn-block btn-lg">Request booking</button>
-            <p class="form-note">By submitting you agree to be contacted about your booking. We never share your details.</p>
-
-            <div id="form-status" class="form-status" role="status" aria-live="polite"></div>
-          </form>
+      <div class="info-panel info-panel-row reveal">
+        <div class="info-item">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="M22 4 12 14.01l-3-3"/></svg></div>
+          <div><h4>How it works</h4><p>Let us know the player's age, which programme you're after and your preferred days. We'll agree a time and sort payment together — no online checkout needed.</p></div>
         </div>
-
-        <!-- ====== SIDE INFO ====== -->
-        <div class="info-panel reveal">
-          <div class="info-item">
-            <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="M22 4 12 14.01l-3-3"/></svg></div>
-            <div><h4>What happens next</h4><p>Your request lands in our booking system instantly. We'll confirm availability and payment details by email or phone within 24 hours.</p></div>
-          </div>
-          <div class="info-item">
-            <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 6-9 12-9 12s-9-6-9-12a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
-            <div><h4>Where we train</h4><p>Sessions are held primarily at <strong>Chelmer Park, Chelmsford</strong>, with other venues across Essex by arrangement. We'll confirm the exact location when we book you in.</p></div>
-          </div>
-          <div class="info-item">
-            <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></div>
-            <div><h4>Flexible &amp; friendly</h4><p>Need to rearrange? No problem — just give us as much notice as you can and we'll sort a new slot.</p></div>
-          </div>
-          <div class="info-item">
-            <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16v12H5.2L4 17.2z"/></svg></div>
-            <div><h4>Prefer to chat first?</h4><p>Call <a href="tel:07983883809">07983 883809</a> or email <a href="mailto:azfootballdevoplment@gmail.com">azfootballdevoplment@gmail.com</a> and we'll help you choose.</p></div>
-          </div>
+        <div class="info-item">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 6-9 12-9 12s-9-6-9-12a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+          <div><h4>Where we train</h4><p>Sessions are held primarily at <strong>Chelmer Park, Chelmsford</strong>, with other venues across Essex by arrangement.</p></div>
         </div>
+        <div class="info-item">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></div>
+          <div><h4>Flexible &amp; friendly</h4><p>Need to rearrange? No problem — just give us as much notice as you can and we'll sort a new slot.</p></div>
+        </div>
+      </div>
 
+      <div style="text-align:center; margin-top:36px;" class="reveal">
+        <p style="color:var(--muted); font-size:0.95rem;">Not sure which programme is right? See <a href="programmes.html" style="color:var(--claret-3);">Programmes &amp; pricing</a> or <a href="contact.html" style="color:var(--claret-3);">ask us anything</a>.</p>
       </div>
     </div>
   </section>
@@ -150,9 +88,7 @@
       <div class="footer-bottom">
         <span>© <span id="year">2026</span> AZ Football Development. All rights reserved.</span>
         <div class="socials">
-          <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg></a>
-          <a href="#" aria-label="TikTok"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 3v3a5 5 0 0 0 4 4v3a8 8 0 0 1-4-1v5a6 6 0 1 1-6-6v3a3 3 0 1 0 3 3V3z"/></svg></a>
-          <a href="#" aria-label="AZ Football Development on Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 9V7c0-1 .5-2 2-2h2V2h-3c-3 0-4 2-4 4v3H8v3h3v9h3v-9h3l1-3z"/></svg></a>
+          <a href="https://www.facebook.com/share/197NoztyKn/?mibextid=wwXIfr" target="_blank" rel="noopener" aria-label="AZ Football Development on Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 9V7c0-1 .5-2 2-2h2V2h-3c-3 0-4 2-4 4v3H8v3h3v9h3v-9h3l1-3z"/></svg></a>
         </div>
       </div>
     </div>
