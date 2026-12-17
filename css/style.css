@@ -789,3 +789,4 @@ blockquote.quote footer::before { content: "— "; }
 .gallery-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; max-width: 760px; }
 .gallery-grid img { width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; border-radius: var(--radius); border: 1px solid var(--line); }
 @media (max-width: 520px) { .gallery-grid { grid-template-columns: 1fr; } }
+.profile p + .btn { margin-top: 28px; }
