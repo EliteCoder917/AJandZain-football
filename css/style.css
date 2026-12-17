@@ -918,3 +918,8 @@ a.info-item { transition: border-color .2s; }
 a.info-item:hover { border-color: rgba(198,255,61,.4); }
 a.info-item h4 { color: var(--text); }
 .info-item p { overflow-wrap: anywhere; }
+
+/* Placeholder while Zain's photo is off */
+.coach .photo.zain-ph { background: radial-gradient(circle at 50% 0%, rgba(198,255,61,.14), transparent 60%), linear-gradient(160deg, #13224a, #0b1328); }
+.coach .photo.zain-ph .initial { font-family: var(--display); font-size: clamp(7rem, 18vw, 11rem); line-height: 1; color: transparent; -webkit-text-stroke: 2px var(--volt); text-shadow: 0 0 40px var(--volt-glow); }
+.coach .photo.zain-ph .tag { font-size: 0.72rem; color: var(--volt); }
