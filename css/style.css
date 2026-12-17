@@ -709,17 +709,18 @@ section { position: relative; z-index: 1; }
 .player:focus-visible { outline: 3px solid var(--claret-3); outline-offset: 3px; }
 .player-pic { display: block; width: 100%; height: 100%; object-fit: cover; object-position: center top; transition: scale .6s var(--ease); }
 .player:hover .player-pic, .player:focus-visible .player-pic { scale: 1.05; }
-.player-info { position: absolute; inset: auto 0 0; padding: 80px 22px 22px; background: linear-gradient(transparent, rgba(10,10,11,.92) 38%); }
-.player-info h2 { font-size: 1.6rem; margin-bottom: 4px; }
+.player-info { position: absolute; inset: auto 0 0; padding: 70px 20px 18px; background: linear-gradient(transparent, rgba(10,10,11,.92) 38%); }
+.player-info h2 { font-size: clamp(1.3rem, 2vw, 1.6rem); margin-bottom: 4px; }
 .player-info p { color: #d4d4d8; font-size: .95rem; }
 .player-more { display: grid; grid-template-rows: 0fr; opacity: 0; transition: grid-template-rows .45s var(--ease), opacity .3s; }
 .player-more > div { overflow: hidden; }
 .player:hover .player-more, .player:focus-visible .player-more { grid-template-rows: 1fr; opacity: 1; }
-.player-more dl { padding-top: 14px; }
-.player-more dl div { margin-bottom: 8px; }
+.player-more dl { padding-top: 10px; }
+.player-more dl div { margin-bottom: 6px; }
 .player dt, .facts dt { color: var(--muted); font-size: .8rem; }
-.player dd { font-size: .92rem; font-weight: 600; }
-.player-link { display: inline-block; margin-top: 6px; font-weight: 700; text-decoration: underline; text-decoration-color: var(--claret-3); text-underline-offset: 5px; }
+.player dd { font-size: .9rem; font-weight: 600; line-height: 1.35; }
+.player dt { font-size: .76rem; }
+.player-link { display: inline-block; margin-top: 4px; font-weight: 700; text-decoration: underline; text-decoration-color: var(--claret-3); text-underline-offset: 5px; }
 .no-photo { position: relative; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; background: linear-gradient(160deg, var(--claret-2), #2a0812); }
 .no-photo b { font-size: 5rem; line-height: 1; margin-bottom: 70px; }
 .no-photo small { position: absolute; top: 16px; right: 16px; color: #fff; }
