@@ -764,4 +764,4 @@ section { position: relative; z-index: 1; }
 /* Player highlight video (portrait clips) */
 .player-video { margin-top: 56px; }
 .player-video h2 { font-size: 1.4rem; margin-bottom: 16px; }
-.player-video video { display: block; width: 100%; max-width: 380px; height: auto; aspect-ratio: 9 / 16; background: #000; border-radius: var(--radius); border: 1px solid var(--line); }
+.player-video video { display: block; width: 100%; max-width: 420px; height: auto; background: #000; border-radius: var(--radius); border: 1px solid var(--line); }
