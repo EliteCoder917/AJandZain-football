@@ -791,3 +791,26 @@ blockquote.quote footer::before { content: "— "; }
 @media (max-width: 520px) { .gallery-grid { grid-template-columns: 1fr; } }
 .profile p + .btn { margin-top: 28px; }
 .contact-cta-grid.contact-cta-single { grid-template-columns: minmax(0, 420px); justify-content: center; }
+
+/* AJ coach page (full-width hero) */
+.aj-block { margin-bottom: 36px; }
+.aj-block h2 { font-size: 1.4rem; margin-bottom: 12px; }
+.aj-block p { color: #d4d4d8; }
+.aj-chips { list-style: none; display: flex; flex-wrap: wrap; gap: 10px; margin: 0 0 40px; }
+.aj-chips li { background: var(--bg-3); border: 1px solid var(--line); border-radius: 999px; padding: 8px 16px; display: flex; gap: 8px; align-items: baseline; }
+.aj-chips span { color: var(--muted); font-size: .78rem; }
+.aj-chips b { font-size: .92rem; }
+.aj-hero { position: relative; height: min(78vh, 760px); min-height: 460px; overflow: hidden; }
+.aj-hero-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 60% 12%; }
+.aj-hero::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(10,10,11,.05), rgba(10,10,11,.25) 45%, var(--bg)); }
+.aj-hero-text { position: absolute; left: 0; right: 0; bottom: 48px; z-index: 1; }
+.aj-hero-text .back { display: table; margin-bottom: 22px; color: #e4e4e7; }
+.aj-hero-text h1 { font-size: clamp(4rem, 12vw, 9rem); line-height: .9; }
+.aj-hero-text p { font-size: 1.2rem; color: #e4e4e7; max-width: 46ch; margin-top: 12px; }
+.aj-narrow { max-width: 760px; }
+@media (max-width: 640px) {
+  .aj-hero { height: auto; min-height: 0; }
+  .aj-hero-img { position: relative; height: auto; aspect-ratio: 4 / 5; object-position: 60% 20%; }
+  .aj-hero::after { display: none; }
+  .aj-hero-text { position: relative; bottom: auto; padding-top: 24px; }
+}
