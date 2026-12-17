@@ -790,3 +790,4 @@ blockquote.quote footer::before { content: "— "; }
 .gallery-grid img { width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; border-radius: var(--radius); border: 1px solid var(--line); }
 @media (max-width: 520px) { .gallery-grid { grid-template-columns: 1fr; } }
 .profile p + .btn { margin-top: 28px; }
+.contact-cta-grid.contact-cta-single { grid-template-columns: minmax(0, 420px); justify-content: center; }

@@ -3,9 +3,9 @@
 A fast, dark-themed static website for AZ Football Development, football
 coaching in Chelmsford, Essex with coaches AJ & Zain.
 
-There's no online booking form or payment system — visitors call or email
+There's no online booking form or payment system — visitors email
 directly, and session times, programme choice and payment are all sorted
-in person or over the phone.
+from there.
 
 ## Pages
 
@@ -17,7 +17,7 @@ in person or over the phone.
 | Programmes | `programmes.html` | Pricing & session types (1-to-1, small group of 3–5) |
 | Success Stories | `players.html` | Grid of players we've coached (nav label: Success Stories) |
 | Player pages | `alex-protsenko.html`, `will-mitchell.html`, `sam-black.html` | One page per player, with facts and testimonial |
-| Bookings | `bookings.html` | Call / email CTA — no online form |
+| Bookings | `bookings.html` | Email CTA — no online form |
 | Contact | `contact.html` | Contact form (opens your email app) + FAQ |
 
 ## Quick preview
@@ -44,7 +44,6 @@ any static host — just publish the repo root.
 
 Search-and-replace these across the `.html` files if anything changes:
 
-- **Phone**: `07983 883809` / `07983883809`
 - **Email**: `azfootballdevoplment@gmail.com`
 - **Venue**: Chelmer Park, Chelmsford
 - **Prices** in `programmes.html` and `index.html`
