@@ -14,7 +14,9 @@ in person or over the phone.
 | Home | `index.html` | Hero, why-us, programmes preview |
 | About | `about.html` | Story, values, coaching pedigree |
 | Coaches | `coaches.html` | AJ & Zain + the pro players who trained them |
-| Programmes | `programmes.html` | Pricing & session types |
+| Programmes | `programmes.html` | Pricing & session types (1-to-1, small group of 3–5) |
+| Players | `players.html` | Grid of players we've coached |
+| Player pages | `alex-protsenko.html`, `will-mitchell.html`, `sam-black.html` | One page per player, with facts and testimonial |
 | Bookings | `bookings.html` | Call / email CTA — no online form |
 | Contact | `contact.html` | Contact form (opens your email app) + FAQ |
 
@@ -54,6 +56,14 @@ Search-and-replace these across the `.html` files if anything changes:
 - `assets/img/logo.png` — AZ Football Development logo
 - `assets/img/coaches/` — AJ & Zain
 - `assets/img/mentors/*.png` — the professional players who trained the coaches
+- `assets/img/players/*.jpg` — players we've coached (4:5 crop, ~900px wide)
+
+All styles live in `css/style.css`.
+
+## Adding a testimonial
+
+Each player page has a `<!-- TESTIMONIAL: ... -->` comment. Replace the
+"Testimonial coming soon." line under it with the player's real quote.
 
 ## Tech
 
