@@ -23,3 +23,19 @@
   from = "/contact"
   to = "/contact.html"
   status = 200
+[[redirects]]
+  from = "/players"
+  to = "/players.html"
+  status = 200
+[[redirects]]
+  from = "/alex-protsenko"
+  to = "/alex-protsenko.html"
+  status = 200
+[[redirects]]
+  from = "/will-mitchell"
+  to = "/will-mitchell.html"
+  status = 200
+[[redirects]]
+  from = "/sam-black"
+  to = "/sam-black.html"
+  status = 200
