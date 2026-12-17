@@ -2,11 +2,17 @@
 [build]
   publish = "."
 
-# Nice URLs: /about instead of /about.html
+# Removed pages: About goes home, Bookings merged into Contact
 [[redirects]]
-  from = "/about"
-  to = "/about.html"
-  status = 200
+  from = "/about*"
+  to = "/"
+  status = 301
+[[redirects]]
+  from = "/bookings*"
+  to = "/contact#book"
+  status = 301
+
+# Nice URLs: /coaches instead of /coaches.html
 [[redirects]]
   from = "/coaches"
   to = "/coaches.html"
@@ -14,10 +20,6 @@
 [[redirects]]
   from = "/programmes"
   to = "/programmes.html"
-  status = 200
-[[redirects]]
-  from = "/bookings"
-  to = "/bookings.html"
   status = 200
 [[redirects]]
   from = "/contact"
