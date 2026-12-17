@@ -760,3 +760,8 @@ section { position: relative; z-index: 1; }
 /* Keep the nav on one line now it has an extra link */
 .brand { flex-shrink: 0; }
 @media (min-width: 721px) and (max-width: 880px) { .nav-links { gap: 0; } .nav-links a { padding: 9px 7px; font-size: .88rem; } .nav-cta { margin-left: 4px; } }
+
+/* Player highlight video (portrait clips) */
+.player-video { margin-top: 56px; }
+.player-video h2 { font-size: 1.4rem; margin-bottom: 16px; }
+.player-video video { display: block; width: 100%; max-width: 380px; height: auto; aspect-ratio: 9 / 16; background: #000; border-radius: var(--radius); border: 1px solid var(--line); }
