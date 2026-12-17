@@ -1,6 +1,6 @@
 # AZ Football Development — Website
 
-A fast, dark-themed static website for AZ Football Development, football
+A fast static website in the "Floodlights" theme (midnight navy with a volt-lime accent) for AZ Football Development, football
 coaching in Chelmsford, Essex with coaches AJ & Zain.
 
 There's no online booking form or payment system — visitors email
@@ -57,7 +57,10 @@ Search-and-replace these across the `.html` files if anything changes:
 - `assets/img/mentors/*.png` — the professional players who trained the coaches
 - `assets/img/players/*.jpg` — players we've coached (4:5 crop, ~900px wide)
 
-All styles live in `css/style.css`.
+Styles: `css/style.css` (all inner pages, Floodlights theme block at the end),
+`css/motion.css` + `css/home.css` (home page). `js/motion.js` adds the scroll
+progress bar, headline reveals, parallax and card tilt on every page, and
+switches it all off for visitors who prefer reduced motion.
 
 ## Adding a testimonial
 

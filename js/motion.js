@@ -1,5 +1,5 @@
 /* ==========================================================================
-   AZ Football — motion layer for the look previews (preview-1/2/3).
+   AZ Football — Floodlights motion layer, loaded on every page.
    Everything here is progressive: with prefers-reduced-motion the page is
    fully static and readable. Scroll work only touches elements that are on
    screen, and only writes transforms / CSS variables (no layout thrash).

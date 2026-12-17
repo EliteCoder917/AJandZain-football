@@ -1,32 +1,36 @@
 /* ==========================================================================
    AJ Football Coaching — Chelmsford, Essex
-   Dark theme with Chelmsford-claret accent
+   Floodlights theme: midnight navy with a volt-lime accent
    ========================================================================== */
 
 :root {
-  /* Core palette */
-  --bg:          #0a0a0b;   /* near-black page background */
-  --bg-2:        #111113;   /* raised surfaces */
-  --bg-3:        #17171a;   /* cards */
-  --line:        #26262b;   /* hairlines / borders */
-  --line-soft:   #1d1d21;
+  /* Floodlights palette: midnight navy with volt-lime accent */
+  --bg:          #060b1a;   /* midnight navy page background */
+  --bg-2:        #0b1328;   /* raised surfaces */
+  --bg-3:        #0f1a36;   /* cards */
+  --line:        rgba(255, 255, 255, 0.12);
+  --line-soft:   rgba(255, 255, 255, 0.08);
 
-  --text:        #f4f4f5;   /* primary text */
-  --muted:       #a1a1aa;   /* secondary text */
-  --faint:       #6b6b73;   /* tertiary text */
+  --text:        #eef2ff;
+  --muted:       #9aa6c7;
+  --faint:       #6c789a;
 
-  /* Chelmsford City claret accent */
-  --claret:      #8a1538;
-  --claret-2:    #b31942;
-  --claret-3:    #e11d48;   /* bright hover */
-  --claret-glow: rgba(179, 25, 66, 0.35);
+  /* Accent. The old "claret" names are kept so existing rules pick up the new colour. */
+  --volt:        #c6ff3d;
+  --volt-glow:   rgba(198, 255, 61, 0.35);
+  --on-volt:     #071022;
+  --claret:      #c6ff3d;
+  --claret-2:    #c6ff3d;
+  --claret-3:    #c6ff3d;
+  --claret-glow: rgba(198, 255, 61, 0.3);
 
-  --radius:   16px;
-  --radius-sm: 10px;
+  --radius:   20px;
+  --radius-sm: 12px;
   --maxw: 1160px;
 
   --shadow: 0 20px 50px -20px rgba(0, 0, 0, 0.8);
   --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --display: "Anton", Impact, "Arial Narrow", sans-serif;
 }
 
 * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -813,4 +817,98 @@ blockquote.quote footer::before { content: "— "; }
   .aj-hero-img { position: relative; height: auto; aspect-ratio: 4 / 5; object-position: 60% 20%; }
   .aj-hero::after { display: none; }
   .aj-hero-text { position: relative; bottom: auto; padding-top: 24px; }
+}
+
+
+/* ==========================================================================
+   FLOODLIGHTS THEME
+   Overrides that turn the shared components into the Floodlights look used
+   on the home page (css/home.css). Keep these at the end of the file.
+   ========================================================================== */
+body::before {
+  top: -20vh; width: 140vw; height: 90vh; opacity: .9;
+  background:
+    conic-gradient(from 180deg at 30% 0%, transparent 170deg, rgba(220,240,255,.10) 180deg, transparent 190deg),
+    conic-gradient(from 180deg at 70% 0%, transparent 170deg, rgba(220,240,255,.08) 180deg, transparent 190deg),
+    radial-gradient(ellipse at center, rgba(40,70,160,.35), transparent 60%);
+}
+
+/* Headings in the condensed display face */
+h1, h2, .page-hero h1, .section-head h2, .cta-band h2, .prog .price, .aj-hero-text h1 {
+  font-family: var(--display); font-weight: 400; text-transform: uppercase; letter-spacing: .01em; line-height: .98;
+}
+.page-hero h1 { font-size: clamp(3rem, 8vw, 5.6rem); }
+.section-head h2 { font-size: clamp(2.4rem, 5.6vw, 4rem); }
+.page-hero h1 .accent, h1 em, h2 em { color: var(--volt); font-style: normal; text-shadow: 0 0 40px var(--volt-glow); }
+.eyebrow { color: var(--volt); letter-spacing: .22em; }
+
+/* Header */
+.site-header { background: rgba(6, 11, 26, 0.78); }
+.nav-links a.active { color: var(--volt); }
+.nav-links a.btn-primary, .nav-links a.btn-primary:hover { color: var(--on-volt); }
+
+/* Buttons: pill shaped, volt with dark text */
+.btn { border-radius: 999px; font-weight: 800; }
+.btn-primary { background: var(--volt); color: var(--on-volt); box-shadow: 0 0 0 0 var(--volt-glow); }
+.btn-primary:hover { box-shadow: 0 0 30px 4px var(--volt-glow); }
+.btn-ghost { background: transparent; border: 1.5px solid rgba(255,255,255,.28); }
+.btn-ghost:hover { border-color: var(--volt); color: var(--volt); }
+.btn svg { transition: transform .25s; }
+.btn:hover svg { transform: translateX(4px); }
+
+/* Cards get the floodlit gradient and a spotlight that follows the mouse */
+.card, .prog, .mentor, .coach, .form-card, .info-item, .contact-cta, .value, .faq details {
+  background: linear-gradient(160deg, rgba(23,36,72,.9), rgba(11,19,40,.9));
+  border-color: var(--line-soft);
+}
+.card, .prog, .contact-cta, .value { position: relative; overflow: hidden; }
+.card::before, .prog::before, .contact-cta::before, .value::before {
+  content: ""; position: absolute; inset: 0; pointer-events: none; opacity: 0; transition: opacity .3s;
+  background: radial-gradient(400px circle at var(--mx, 50%) var(--my, 0%), rgba(198,255,61,.14), transparent 45%);
+}
+.card:hover::before, .prog:hover::before, .contact-cta:hover::before, .value:hover::before { opacity: 1; }
+.card:hover, .contact-cta:hover, .coach:hover, .mentor:hover { border-color: rgba(198,255,61,.4); }
+.card .ico { background: rgba(198,255,61,.1); border-color: rgba(198,255,61,.3); }
+.prog .pill { background: rgba(198,255,61,.12); border-color: rgba(198,255,61,.3); }
+.prog .price { font-size: 3rem; }
+.prog .price span { font-family: "Inter", sans-serif; text-transform: none; }
+.prog.featured { box-shadow: 0 0 50px -24px var(--volt-glow); }
+
+/* CTA band: night pitch with a volt edge */
+.cta-band {
+  background: radial-gradient(circle at 50% 0%, rgba(198,255,61,.16), transparent 60%), linear-gradient(160deg, #13224a, #0b1328);
+  border: 1px solid rgba(198,255,61,.35);
+}
+.cta-band h2 { font-size: clamp(2.4rem, 6vw, 4rem); }
+.cta-band .btn-ghost { background: var(--volt); color: var(--on-volt); border-color: transparent; }
+
+/* Forms */
+.field input:focus, .field select:focus, .field textarea:focus { border-color: var(--volt); box-shadow: 0 0 0 3px rgba(198,255,61,.18); }
+
+/* Footer */
+.site-footer { background: #040817; }
+.footer-col h5 { color: var(--volt); }
+.footer-col a:hover { color: var(--text); }
+.socials a:hover { color: var(--on-volt); background: var(--volt); border-color: var(--volt); }
+
+/* Players, profiles and AJ's page */
+.player-info { background: linear-gradient(transparent, rgba(6,11,26,.94) 38%); }
+.no-photo { background: linear-gradient(160deg, #1a2b5c, #0b1328); }
+.player-video video, .profile-pic, .gallery-grid img { border-radius: var(--radius); }
+.aj-hero::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(6,11,26,.35), transparent 35%, rgba(6,11,26,.92) 85%, var(--bg)); pointer-events: none; }
+.aj-hero-text { z-index: 2; }
+
+/* Motion layer (js/motion.js): scroll progress bar, headline word reveal, tilt */
+.progress-bar { position: fixed; top: 0; left: 0; right: 0; height: 3px; transform-origin: 0 50%; transform: scaleX(0); z-index: 60; pointer-events: none; background: var(--volt); box-shadow: 0 0 12px var(--volt); }
+[data-split] .w { display: inline-block; overflow: hidden; vertical-align: top; padding-bottom: .08em; margin-bottom: -.08em; }
+[data-split] .w > span { display: inline-block; transform: translateY(105%); transition: transform .9s var(--ease); transition-delay: calc(var(--i) * 70ms); }
+[data-split].in .w > span { transform: none; }
+.js .reveal { transform: none; translate: 0 26px; transition: opacity .7s var(--ease) var(--d, 0ms), translate .7s var(--ease) var(--d, 0ms), transform .25s ease-out, border-color .25s; }
+.js .reveal.in { translate: none; }
+[data-tilt] { transform: perspective(900px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)); }
+[data-tilt]:hover { transform: perspective(900px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)); }
+
+@media (prefers-reduced-motion: reduce) {
+  [data-split] .w > span, .js .reveal { transform: none !important; translate: none !important; opacity: 1 !important; }
+  [data-tilt] { transform: none !important; }
 }

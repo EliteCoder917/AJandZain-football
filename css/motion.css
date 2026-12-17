@@ -1,7 +1,6 @@
 /* ==========================================================================
-   Shared structure for the look previews (preview-1/2/3.html).
-   Each preview adds its own theme file on top. Preview only — the live
-   site still uses css/style.css.
+   Motion + layout base for the home page (index.html), used with css/home.css.
+   Other pages use css/style.css, which carries the same Floodlights theme.
    ========================================================================== */
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 html { -webkit-text-size-adjust: 100%; overflow-x: clip; }
@@ -66,16 +65,6 @@ section { position: relative; }
 
 /* ---------- Tilt cards ---------- */
 [data-tilt] { transform: perspective(900px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)); transition: transform .25s ease-out; }
-
-/* ---------- Preview switcher (only on preview pages) ---------- */
-.preview-bar { position: fixed; left: 50%; bottom: 14px; transform: translateX(-50%); z-index: 70; display: flex; align-items: center; gap: 4px; padding: 5px; border-radius: 999px; background: rgba(15,15,18,.88); color: #fff; font: 600 13px/1 system-ui, -apple-system, "Segoe UI", sans-serif; box-shadow: 0 10px 30px rgba(0,0,0,.35); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); max-width: calc(100vw - 20px); }
-.preview-bar span { padding: 0 10px 0 12px; opacity: .7; white-space: nowrap; }
-.preview-bar a { padding: 9px 13px; border-radius: 999px; white-space: nowrap; }
-.preview-bar a[aria-current] { background: #fff; color: #111; }
-.preview-bar b { font-weight: 700; } .preview-bar em { font-style: normal; }
-@media (min-width: 900px) { .preview-bar { left: auto; right: 16px; transform: none; } }
-@media (max-width: 1100px) { .preview-bar em { display: none; } .preview-bar a { padding: 9px 14px; } }
-@media (max-width: 480px) { .preview-bar span { padding: 0 6px 0 10px; } }
 
 /* ---------- Reduced motion: everything visible, nothing moves ---------- */
 @media (prefers-reduced-motion: reduce) {
