@@ -172,6 +172,18 @@
   sizeHScroll();
   queue();
 
+  /* ---------- Background videos: only play when allowed and on screen ---------- */
+  document.querySelectorAll("video[data-autoplay]").forEach(function (v) {
+    if (reduced) { v.removeAttribute("autoplay"); v.pause(); return; }
+    v.muted = true;
+    if (!("IntersectionObserver" in window)) { v.play().catch(function () {}); return; }
+    new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (e.isIntersecting) v.play().catch(function () {}); else v.pause();
+      });
+    }).observe(v);
+  });
+
   /* ---------- Pointer effects (desktop only) ---------- */
   if (reduced || !finePointer) return;
 
@@ -217,6 +229,19 @@
       if (!running) { running = true; requestAnimationFrame(follow); }
     }, { passive: true });
   }
+
+  // Torch: element gets --cx/--cy at the pointer
+  document.querySelectorAll("[data-torch]").forEach(function (el) {
+    var sel = el.getAttribute("data-torch");
+    var ref = (sel && el.querySelector(sel)) || el;
+    el.addEventListener("pointermove", function (e) {
+      var r = ref.getBoundingClientRect();
+      ref.style.setProperty("--cx", (e.clientX - r.left).toFixed(0) + "px");
+      ref.style.setProperty("--cy", (e.clientY - r.top).toFixed(0) + "px");
+      el.classList.add("torch-on");
+    });
+    el.addEventListener("pointerleave", function () { el.classList.remove("torch-on"); });
+  });
 
   // Hero layers that drift with the pointer
   document.querySelectorAll("[data-pointer-scene]").forEach(function (scene) {
