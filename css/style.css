@@ -765,3 +765,13 @@ section { position: relative; z-index: 1; }
 .player-video { margin-top: 56px; }
 .player-video h2 { font-size: 1.4rem; margin-bottom: 16px; }
 .player-video video { display: block; width: 100%; max-width: 420px; height: auto; background: #000; border-radius: var(--radius); border: 1px solid var(--line); }
+
+/* Player write-ups */
+.profile p { color: #d4d4d8; }
+.moments { list-style: none; display: grid; gap: 10px; }
+.moments li { position: relative; padding-left: 26px; color: #d4d4d8; }
+.moments li::before { content: "★"; position: absolute; left: 0; top: 0; color: var(--claret-3); }
+blockquote.quote { margin: 0 0 30px; }
+blockquote.quote p { color: var(--text); font-size: 1.1rem; font-style: italic; }
+blockquote.quote footer { margin-top: 8px; color: var(--muted); font-size: .9rem; }
+blockquote.quote footer::before { content: "— "; }

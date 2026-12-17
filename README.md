@@ -15,7 +15,7 @@ in person or over the phone.
 | About | `about.html` | Story, values, coaching pedigree |
 | Coaches | `coaches.html` | AJ & Zain + the pro players who trained them |
 | Programmes | `programmes.html` | Pricing & session types (1-to-1, small group of 3–5) |
-| Players | `players.html` | Grid of players we've coached |
+| Success Stories | `players.html` | Grid of players we've coached (nav label: Success Stories) |
 | Player pages | `alex-protsenko.html`, `will-mitchell.html`, `sam-black.html` | One page per player, with facts and testimonial |
 | Bookings | `bookings.html` | Call / email CTA — no online form |
 | Contact | `contact.html` | Contact form (opens your email app) + FAQ |
