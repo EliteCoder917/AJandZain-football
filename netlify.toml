@@ -39,3 +39,7 @@
   from = "/sam-black"
   to = "/sam-black.html"
   status = 200
+[[redirects]]
+  from = "/aj"
+  to = "/aj.html"
+  status = 200
