@@ -9,8 +9,8 @@ How AZ plans, makes, posts and learns from Instagram content. The videos also su
 | [3. Competitors](03-competitors/README.md) | Method and template | Research |
 | [4. Viral research](04-viral-research/README.md) | Method and template | Findings |
 | [5. Ideas](05-ideas/README.md) | Template | Idea bank |
-| [6. Hooks and scripts](06-hooks-and-scripts/README.md) | Guide and template | Hooks and scripts |
-| [7. Reels and editing](07-reels-and-editing/README.md) | **Full guide** | Clip library |
+| [6. Hooks and scripts](06-hooks-and-scripts/README.md) | Template | Guide, hooks and scripts |
+| [7. Reels and editing](07-reels-and-editing/README.md) | Posting checklist | Full guide and clip library |
 | [8. Carousels](08-carousels/README.md) | Guide and template | Drafts |
 | [9. Scheduling](09-scheduling/README.md) | Template and checklist | Calendar |
 | [10. Analytics](10-analytics/README.md) | Report template | Results |

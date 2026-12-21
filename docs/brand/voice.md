@@ -9,7 +9,7 @@ the corrections he made.
   (Assumption, based on scripts AJ used)
 - **Educational.** Show what's good, what to improve and why it matters in a game.
   (Confirmed, AJ, 19 Dec 2026)
-- **Natural, not forced.** AJ rejects anything that sounds fake or like "AI slop".
+- **Natural, not forced.** It should sound like a real coach.
   (Confirmed, 18-19 Dec 2026)
 - **Honest about progress.** AJ suggested "getting sharper day by day" for a clip that wasn't
   perfect. (Confirmed, 19 Dec 2026)
@@ -37,12 +37,3 @@ the corrections he made.
 - Overclaiming, such as saying one session led to a contract
 - Invented quotes, numbers or urgency
 - Long introductions. AJ cut one so the video began with "This is..." and the player.
-
-## Voiceover
-
-- British, male, natural and masculine, without a twang or high pitch (Confirmed, 19 Dec 2026)
-- One continuous take, with short, realistic pauses (Confirmed, 18-19 Dec 2026)
-- AJ has used the ElevenLabs voice "Mike". He'd rather not record his own voice for now.
-
-Settings and editing detail are in
-[Reels and editing](../instagram/07-reels-and-editing/README.md).

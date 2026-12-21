@@ -24,6 +24,12 @@ private open questions live in the AZ Football Development project on claude.ai,
 `/mnt/project-files/knowledge-base/`. If that folder isn't available in your session, say so
 and carry on with what's here. Don't recreate private content in this repo.
 
+- Before any video work, read `instagram/07-reels-and-editing/guide.md` there.
+- After a major update to the private half, copy the whole folder to
+  `/mnt/project-files/knowledge-base-backups/YYYY-MM-DD/`. Add `-2`, `-3` and so on if that
+  date exists, and never overwrite a backup.
+- Untested ideas, and how content is produced, belong in the private half.
+
 ## Rules
 
 - Don't invent facts, results, quotes or testimonials. If something is marked Missing, ask AJ.
