@@ -9,7 +9,7 @@
 | Main venue | Chelmer Park, Chelmsford | Website |
 | Other venues | Across Essex, by arrangement | Website |
 | Website | https://a-jand-zain-football.vercel.app | Confirmed, AJ, 17 Dec 2026 |
-| Email | `azfootballdevoplment@gmail.com` | Website. **Spelling needs checking**, see [open questions](open-questions.md) |
+| Email | `azfootballdevoplment@gmail.com` | Confirmed, AJ, 21 Dec 2026. The spelling "devoplment" is correct, so don't "fix" it. |
 | Phone | Not published. AJ had it removed. | Confirmed, AJ, 17 Dec 2026 |
 | Facebook | [Page linked in the footer](https://www.facebook.com/share/197NoztyKn/?mibextid=wwXIfr) | Website |
 | Instagram, TikTok | Handles | Missing |
