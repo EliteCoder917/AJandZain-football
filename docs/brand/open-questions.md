@@ -3,10 +3,6 @@
 Questions that are fine to keep in public. Sensitive ones are in the private half.
 When AJ answers, move the fact into its proper file and delete the question.
 
-## Check first
-
-- [ ] Is `azfootballdevoplment@gmail.com` the real address? "Development" is misspelled in it.
-
 ## Business
 
 - [ ] What are the business goals for the next 3-12 months?
