@@ -15,7 +15,7 @@ How AZ plans, makes, posts and learns from Instagram content. The videos also su
 | [9. Scheduling](09-scheduling/README.md) | Template and checklist | Calendar |
 | [10. Analytics](10-analytics/README.md) | Report template | Results |
 
-The private half is `knowledge-base/instagram/` in the project's shared folder, with the same section names.
+The private half is the `04 Instagram` folder of the Business HQ vault. Results are in `06 Analytics`.
 
 ## How it fits together
 

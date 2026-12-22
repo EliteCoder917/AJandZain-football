@@ -1,6 +1,6 @@
 # Reels and editing
 
-The full editing guide is in the private half, in `instagram/07-reels-and-editing/guide.md`.
+The full editing guide is in the private half, in the Editing Guide note.
 **Read it before making or changing any video.** If it isn't available, ask AJ.
 
 For the look, use [visual identity](../../brand/visual-identity.md).

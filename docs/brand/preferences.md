@@ -21,4 +21,4 @@ All Confirmed, from AJ's messages of 17-19 December 2026.
 
 ## Video
 
-Video preferences are in the private half, in `instagram/07-reels-and-editing/guide.md`.
+Video preferences are in the private half, in the Editing Guide note.

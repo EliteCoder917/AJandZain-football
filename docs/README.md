@@ -20,12 +20,12 @@ The central reference for the business: brand, website, Instagram and future aut
 
 This repo is public, so it holds brand facts, guides and blank templates. Working content
 (strategy, research, unposted ideas and scripts, schedule, results, private questions) is in
-the AZ Football Development project's shared folder, under `knowledge-base/`, with matching
-section names.
+Business HQ, AJ's private Obsidian vault, which is the main copy of everything. Where these docs
+say "the private half", they mean that vault. See `CLAUDE.md` for how to reach it.
 
 ## Keeping it current
 
-1. Change the fact in the one file that owns it, and link to it from elsewhere.
+1. Change the fact in the vault first, then in the one file here that owns it, and link to it from elsewhere.
 2. Update the label and date.
 3. If a fact is also on the website, change both together.
 
