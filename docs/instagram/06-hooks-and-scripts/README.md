@@ -29,4 +29,4 @@ Read [brand voice](../../brand/voice.md) first. Working hooks and scripts are in
 - [ ] Every line describes something the clip really shows
 - [ ] It sounds natural when read aloud
 
-The full checklist and structure are in the private half, in `guide.md`.
+The full checklist and structure are in the private half, in the Reels and Scripts note.

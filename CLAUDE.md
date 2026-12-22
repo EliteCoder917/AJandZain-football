@@ -17,26 +17,34 @@ website and the public half of the business knowledge base.
 
 `docs/README.md` is the full index and explains the fact labels.
 
-## Private half
+## Private half: the Business HQ vault
 
-This repo is **public**. Research, unposted ideas and scripts, the schedule, results and
-private open questions live in the AZ Football Development project on claude.ai, at
-`/mnt/project-files/knowledge-base/`. If that folder isn't available in your session, say so
-and carry on with what's here. Don't recreate private content in this repo.
+This repo is **public**. The main copy of all business knowledge is **Business HQ**, AJ's private
+Obsidian vault on AJ's Mac. These docs are the public-safe part of it. Research, unposted ideas and
+scripts, the schedule, results and private questions are only in the vault.
 
-- Before any video work, read `instagram/07-reels-and-editing/guide.md` there.
-- After a major update to the private half, copy the whole folder to
-  `/mnt/project-files/knowledge-base-backups/YYYY-MM-DD/`. Add `-2`, `-3` and so on if that
-  date exists, and never overwrite a backup.
-- Untested ideas, and how content is produced, belong in the private half.
+- **In the AZ Football Development project on claude.ai:** read
+  `/mnt/project-files/business-hq/CLAUDE.md` first. It gives the vault's location, folder guide, which
+  notes to read for each task, and how to save changes. That folder is a copy for when the Mac is off.
+- **In Claude Code on AJ's Mac:** open the vault folder and read the `CLAUDE.md` inside it. Ask AJ
+  where it is if you can't find it.
+- **Anywhere else:** say the vault isn't available and carry on with what's here.
+
+Rules for keeping the two in step:
+
+- The vault wins if it disagrees with these docs. Fix the doc if the fact is public.
+- When a public fact changes, update the vault note and the matching doc in the same piece of work.
+- Before any video work, read the vault's Editing Guide.
+- Never copy private notes, untested ideas, or the vault's address into this repo.
+- `/mnt/project-files/knowledge-base/` is the older private half, kept only as a record.
 
 ## Rules
 
 - Don't invent facts, results, quotes or testimonials. If something is marked Missing, ask AJ.
-- When AJ confirms or corrects something, update the matching file, its label and its date.
+- When AJ confirms or corrects something, update the vault note that owns it, then the matching file
+  here if it's public. Update the label and date in both.
 - Never commit passwords, API keys, phone numbers, or names or details of under-18 players.
-- Before reusing a player's quote or image somewhere new, check the private notes on
-  wording and permission.
+- Before reusing a player's quote or image somewhere new, check the vault's Permissions note.
 
 ## Website
 
