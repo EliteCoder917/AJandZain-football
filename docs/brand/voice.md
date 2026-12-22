@@ -1,7 +1,27 @@
 # Brand voice
 
-There's no approved voice guide yet. This is drawn from wording AJ approved or used, and from
-the corrections he made.
+AJ described the personality, tone and phrases on 22 Dec 2026. The example lines come from wording AJ
+approved or used before that, and from corrections AJ made.
+
+## Personality (Confirmed, AJ, 22 Dec 2026)
+
+Confident, bold, energetic, inspirational, modern and approachable.
+
+## Tone for each type of post (Confirmed, AJ, 22 Dec 2026)
+
+| Type of post | How it should sound |
+|---|---|
+| Educational | Knowledgeable and helpful |
+| Promotional | Confident and persuasive |
+| Behind the scenes | Relaxed and personal |
+| Motivational | Energetic and inspiring |
+
+## Phrases and themes AJ likes (Confirmed, AJ, 22 Dec 2026)
+
+- "The work behind your results"
+- "Develop to your potential"
+- "Become the best player you can be"
+- Confidence and self-trust
 
 ## How AZ sounds
 
@@ -37,3 +57,5 @@ the corrections he made.
 - Overclaiming, such as saying one session led to a contract
 - Invented quotes, numbers or urgency
 - Long introductions. AJ cut one so the video began with "This is..." and the player.
+- Lots of emojis, especially generic or unnatural ones, because they look like AI (Confirmed, AJ, 22 Dec 2026)
+- Unachievable claims, exaggerated promises and overused motivational talk (Confirmed, AJ, 22 Dec 2026)
