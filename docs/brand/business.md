@@ -42,9 +42,6 @@ What AJ has emphasised for content (Confirmed, 18-19 Dec 2026):
 - Small details and good habits in every drill, warm-up and session carry over into games.
 - Practice should be game-realistic.
 
-**Assumption:** the thread joining these is "match-realistic details, taught by young coaches
-who are still in the game". AJ hasn't approved this as a positioning line.
-
 ## Claims that need care
 
 - The site says mentor involvement "does not imply a formal endorsement or partnership".

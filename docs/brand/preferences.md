@@ -21,14 +21,4 @@ All Confirmed, from AJ's messages of 17-19 December 2026.
 
 ## Video
 
-- Liked: real footage, freeze-frames and simple pointers that teach
-- Spotlights around players, not coloured rings
-- No 3D animation in the player breakdowns
-- No slow-motion tags
-- Text stays up long enough to understand
-- Labels and arrows never cover the player, the face or each other
-- Every clip and arrow must match what the voice says
-- No harsh sound effects, and music that's audible but under the voice
-
-The full editing checklist is in
-[Reels and editing](../instagram/07-reels-and-editing/README.md).
+Video preferences are in the private half, in `instagram/07-reels-and-editing/guide.md`.

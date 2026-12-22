@@ -14,12 +14,6 @@ No customer data has been shared yet, so most of this comes from the website.
 - People who want to learn: AJ wants clips that help, inform and educate (Confirmed, 18-19 Dec 2026)
 - Platforms AJ has named: Facebook, TikTok and Instagram (Confirmed, 18-19 Dec 2026)
 
-## Assumptions to test
-
-- Parents make the booking decision for younger players, so they need trust, safety and clear logistics.
-- Teenage players respond more to technique clips, pro examples and match situations.
-- Local reach matters more to bookings than total views.
-
 ## Missing
 
 - Which age group AJ and Zain most want to attract
