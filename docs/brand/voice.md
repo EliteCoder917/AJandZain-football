@@ -29,6 +29,7 @@ Confident, bold, energetic, inspirational, modern and approachable.
   (Assumption, based on scripts AJ used)
 - **Educational.** Show what's good, what to improve and why it matters in a game.
   (Confirmed, AJ, 19 Dec 2026)
+- **As human as possible.** No generic or AI-sounding phrases. (Confirmed, AJ, 22 Dec 2026)
 - **Natural, not forced.** It should sound like a real coach.
   (Confirmed, 18-19 Dec 2026)
 - **Honest about progress.** AJ suggested "getting sharper day by day" for a clip that wasn't
