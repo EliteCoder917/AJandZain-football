@@ -6,8 +6,8 @@
 | What it is | A new 1-to-1 and group football coaching business | Confirmed, AJ, 19 Dec 2026 |
 | Coaches | AJ and Zain | Confirmed, AJ, 17 Dec 2026 |
 | Area | Chelmsford and Essex | Website |
-| Main venue | Chelmer Park, Chelmsford | Website |
-| Other venues | Across Essex, by arrangement | Website |
+| Venue | Chelmer Park, Chelmsford. The only one for now. | Confirmed, AJ, 22 Dec 2026 |
+| Other venues | The site says across Essex, by arrangement. Check with AJ before repeating it. | Website |
 | Website | https://a-jand-zain-football.vercel.app | Confirmed, AJ, 17 Dec 2026 |
 | Email | `azfootballdevoplment@gmail.com` | Confirmed, AJ, 21 Dec 2026. The spelling "devoplment" is correct, so don't "fix" it. |
 | Phone | Not published. AJ had it removed. | Confirmed, AJ, 17 Dec 2026 |

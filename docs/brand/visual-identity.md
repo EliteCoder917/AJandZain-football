@@ -1,10 +1,13 @@
 # Visual identity
 
-The look is called **Floodlights**: a night match, dark navy with bright lime. AJ chose it from
+**Brand colours aren't decided yet** (Confirmed, AJ, 22 Dec 2026). The colours below are the website's
+colour scheme, so don't call them the brand colours.
+
+The website look is called **Floodlights**: a night match, dark navy with bright lime. AJ chose it from
 six options and asked for it on every page (Confirmed, 17 Dec 2026). It replaced an older
 dark and claret look, so don't use red or claret.
 
-## Colours (from `css/style.css`)
+## Website colours (from `css/style.css`)
 
 | Use | Hex |
 |---|---|

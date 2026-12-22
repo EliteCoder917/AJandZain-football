@@ -15,7 +15,7 @@
 
 ## Details for both (Website)
 
-- **Ages:** from around 6 upwards, including teenagers and adults
+- **Ages:** 6 and older (Confirmed, AJ, 22 Dec 2026). The website adds teenagers and adults.
 - **Bring:** boots or trainers, shin pads and a drink. Balls and equipment are provided.
 - **Prices are guides.** Customers can ask about bespoke plans and sibling rates.
 
