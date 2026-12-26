@@ -12,7 +12,8 @@
 | Email | `azfootballdevoplment@gmail.com` | Confirmed, AJ, 21 Dec 2026. The spelling "devoplment" is correct, so don't "fix" it. |
 | Phone | Not published. AJ had it removed. | Confirmed, AJ, 17 Dec 2026 |
 | Facebook | [Page linked in the footer](https://www.facebook.com/share/197NoztyKn/?mibextid=wwXIfr) | Website |
-| Instagram, TikTok | Handles | Missing |
+| Instagram | `azfootballdevelopment.official` | Confirmed, AJ, 26 Dec 2026 |
+| TikTok | `azfootballdevelopment` | Confirmed, AJ, 26 Dec 2026 |
 
 ## How booking works (Website)
 
