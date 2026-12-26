@@ -24,5 +24,5 @@ When AJ answers, move the fact into its proper file and delete the question.
 
 ## Social
 
-- [ ] What are the Instagram and TikTok handles?
+- [x] What are the Instagram and TikTok handles? Answered 26 Dec 2026, see `business.md`.
 - [ ] How often can AJ realistically film and post?
